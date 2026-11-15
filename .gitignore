@@ -12,3 +12,5 @@ assembler
 
 # Temporary files
 *~
+# Error screenshots
+Error in file*.png
