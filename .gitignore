@@ -1,0 +1,14 @@
+# Compiled object files
+*.o
+
+# Executable
+assembler
+
+# Generated output files
+*.am
+*.ob
+*.ent
+*.ext
+
+# Temporary files
+*~
